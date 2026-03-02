@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akhan Ege Yazıcı | Interactive CV</title>
+  <meta name="description" content="Interactive one-page CV for Akhan Ege Yazıcı, an entry-level AI and systems developer.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akhan Ege Yazıcı | Interactive CV">
+  <meta property="og:description" content="Entry-level AI and systems developer with an operations background and three demo prototypes.">
+  <meta property="og:url" content="#">
+  <meta property="og:site_name" content="Akhan Ege Yazıcı CV">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22grad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2300f5c4%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2300a8ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230%22%20fill%3D%22%230f172a%22%20stroke%3D%22url(%23grad)%22%20stroke-width%3D%222%22/%3E%3Cpolyline%20points%3D%2224%2C22%2036%2C32%2024%2C42%22%20fill%3D%22none%22%20stroke%3D%22url(%23grad)%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cline%20x1%3D%2238%22%20y1%3D%2242%22%20x2%3D%2246%22%20y2%3D%2242%22%20stroke%3D%22url(%23grad)%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2220%22%20y1%3D%2250%22%20x2%3D%2244%22%20y2%3D%2250%22%20stroke%3D%22url(%23grad)%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.6%22/%3E%3C/svg%3E">
+  <style>
+    :root{--bg:#09111d;--bg2:#142340;--panel:rgba(255,255,255,.09);--line:rgba(255,255,255,.12);--text:#f4f7fb;--muted:#cad4e1;--accent:#7be3c6;--accent2:#4fd0af;--dark:#08111d;--r:22px;--shadow:0 18px 46px rgba(0,0,0,.28);--max:1100px;--nav:72px;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);color:var(--text);line-height:1.5;min-height:100vh;overflow-x:hidden;background:linear-gradient(140deg,var(--bg),var(--bg2) 48%,#09111d);position:relative}
+    a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button,a{border:0;background:none}:focus-visible{outline:3px solid rgba(123,227,198,.7);outline-offset:3px}
+    #bgfx{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;display:block}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 50% 50%,rgba(123,227,198,.05),transparent 34%),radial-gradient(circle at 22% 24%,rgba(139,92,246,.06),transparent 26%),radial-gradient(circle at 78% 18%,rgba(79,208,175,.05),transparent 24%)}
+    .wrap{width:min(calc(100% - 24px),var(--max));margin:auto}.glass{background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.05));border:1px solid var(--line);backdrop-filter:blur(18px);box-shadow:var(--shadow);border-radius:var(--r)}
+    .top{position:sticky;top:0;z-index:40;background:rgba(9,17,29,.76);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.08)}.topin{min-height:var(--nav);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}.brand,.tools,.navlinks,.langs,.facts,.cta,.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.brand{gap:12px;min-width:0}.logo{width:42px;height:42px;flex:0 0 42px;display:block}.logo svg{width:100%;height:100%;display:block}.brand p{margin:0}.b1{font-size:.95rem;font-weight:700}.b2{font-size:.8rem;color:var(--muted)}
+    .pill,.btn{padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:var(--muted);transition:.2s transform,.2s background,.2s color,.2s border-color}.pill:hover,.pill.active,.btn:hover,.lang.active{transform:translateY(-1px);color:var(--text);background:rgba(123,227,198,.08);border-color:rgba(123,227,198,.28)}.lang.active{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--dark);font-weight:800;border-color:transparent}
+    main{padding:24px 0 40px}section{margin:0 0 18px;scroll-margin-top:calc(var(--nav) + 18px)}.hero,.section{padding:22px}.heroGrid,.two,.skills,.projects,.contactGrid{display:grid;gap:18px}
+    h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em}h1{font-size:clamp(2.2rem,6vw,4.1rem);max-width:10ch}h2{font-size:clamp(1.45rem,4vw,2rem);margin-bottom:14px}h3{font-size:1.02rem}p{margin:0;color:var(--muted)}.stack{display:grid;gap:14px}.heroTitle{display:grid;gap:6px;max-width:40ch}.heroRole{display:block;font-size:clamp(1.1rem,3vw,1.5rem);font-weight:800;line-height:1.15;color:#eef4fb}.heroTag{display:block;font-size:clamp(.92rem,2.2vw,1.05rem);font-weight:600;line-height:1.35;color:#bfcddd}.heroSummary{max-width:60ch}
+    .fact{padding:10px 12px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:.9rem;color:#eaf0f8}.btn{min-height:46px;padding:12px 15px;border-radius:14px;color:var(--text);display:inline-flex;align-items:center;justify-content:center}.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--dark);font-weight:800;border-color:transparent}
+    .card,.tile,.project,.item,.contactCard{padding:18px;border-radius:18px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05)}.label{font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.value{font-size:1rem;font-weight:650;color:#eef4fb}.intro{margin-bottom:18px;max-width:62ch}
+    .list,.bul,.train{list-style:none;margin:0;padding:0;display:grid;gap:10px}.skill{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}.tag{padding:5px 9px;border-radius:999px;font-size:.76rem;font-weight:800;border:1px solid rgba(123,227,198,.22);background:rgba(123,227,198,.08);color:#defbf1}
+    .topline{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:12px}.badge{padding:6px 10px;border-radius:999px;font-size:.76rem;font-weight:800;color:var(--dark);background:linear-gradient(135deg,var(--accent),var(--accent2))}.timeline{display:grid;gap:14px}.item{position:relative;padding-left:20px}.item:before{content:"";position:absolute;left:0;top:22px;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(123,227,198,.12)}
+    .meta{font-size:.88rem;color:#dbe6f5;margin:6px 0 12px}.bul li,.train li{position:relative;padding-left:16px;color:var(--muted)}.bul li:before,.train li:before{content:"";position:absolute;left:0;top:.68em;width:6px;height:6px;border-radius:50%;background:rgba(123,227,198,.82)}
+    .acc{margin-top:16px}.toggle{width:100%;padding:14px 16px;border-radius:14px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);color:#eef4fb;font-weight:700}.ico{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(123,227,198,.08);color:var(--accent);font-weight:800}#more[hidden]{display:none}
+    .contactItem{display:grid;gap:4px}.pdf{margin-top:12px;padding:12px 14px;border-radius:14px;background:rgba(123,227,198,.08);border:1px solid rgba(123,227,198,.12);color:#defbf1;font-size:.92rem}
+    .toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,24px);opacity:0;pointer-events:none;z-index:100;padding:10px 14px;border-radius:999px;background:rgba(10,18,31,.92);border:1px solid rgba(123,227,198,.24);color:#eef4fb;box-shadow:0 12px 28px rgba(0,0,0,.24);transition:.2s opacity,.2s transform}.toast.show{opacity:1;transform:translate(-50%,0)}.printOnly{display:none}
+    @media (min-width:760px){.heroGrid{grid-template-columns:minmax(0,1.4fr) minmax(280px,.9fr)}.two{grid-template-columns:1fr 1fr}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.projects{grid-template-columns:repeat(3,minmax(0,1fr))}.contactGrid{grid-template-columns:1.1fr .9fr}}
+    @media (min-width:980px){.skills{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media (max-width:759px){.topin{align-items:flex-start}.tools{width:100%;justify-content:flex-start}.navlinks{order:2}.langs{order:1}.hero,.section{padding:18px}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+    @media print{@page{size:A4;margin:12mm}body{background:#fff!important;color:#111827;font-size:10.2pt}body:before,body:after,#bgfx,.top,.toast,.liveOnly{display:none!important}.printOnly{display:block;margin:0 0 10px;font-weight:800}.wrap{width:100%;max-width:none}main{padding:0}.glass,.card,.tile,.project,.item,.contactCard{background:#fff!important;box-shadow:none!important;backdrop-filter:none!important;border-color:rgba(17,24,39,.12)!important}section{margin-bottom:8px;break-inside:avoid}.hero,.section{padding:12px}.heroGrid,.two,.skills,.projects,.contactGrid{grid-template-columns:1fr 1fr;gap:10px}.projects{grid-template-columns:repeat(3,1fr)}.cta,.toggle{display:none!important}#more[hidden]{display:grid!important}h1{font-size:22pt}h2{font-size:14pt;margin-bottom:10px}h3{font-size:10.8pt}}
+  </style>
+</head>
+<body>
+  <canvas id="bgfx" aria-hidden="true"></canvas>
+  <header class="top liveOnly">
+    <div class="wrap topin">
+      <div class="brand"><div class="logo" aria-hidden="true"><svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00f5c4"/><stop offset="100%" stop-color="#00a8ff"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="#0f172a" stroke="url(#grad)" stroke-width="2"/><polyline points="24,22 36,32 24,42" fill="none" stroke="url(#grad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="38" y1="42" x2="46" y2="42" stroke="url(#grad)" stroke-width="3" stroke-linecap="round"/><line x1="20" y1="50" x2="44" y2="50" stroke="url(#grad)" stroke-width="2" stroke-linecap="round" opacity="0.6"/></svg></div><div><p class="b1" data-t="name"></p><p class="b2" data-t="navRole"></p></div></div>
+      <div class="tools">
+        <nav class="navlinks" aria-label="Section navigation">
+          <button class="pill navlink" type="button" data-go="skills" data-t="nav.skills"></button>
+          <button class="pill navlink" type="button" data-go="projects" data-t="nav.projects"></button>
+          <button class="pill navlink" type="button" data-go="experience" data-t="nav.experience"></button>
+          <button class="pill navlink" type="button" data-go="education" data-t="nav.education"></button>
+          <button class="pill navlink" type="button" data-go="contact" data-t="nav.contact"></button>
+        </nav>
+        <div class="langs" role="group" aria-label="Language switcher">
+          <button class="pill lang" type="button" data-lang="tr">TR</button>
+          <button class="pill lang" type="button" data-lang="en">EN</button>
+          <button class="pill lang" type="button" data-lang="de">DE</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="printOnly" data-t="printBanner"></p>
+    <section class="glass hero" id="top">
+      <div class="heroGrid">
+        <div class="stack">
+          <div><h1 data-t="name"></h1><div class="heroTitle"><span class="heroRole" data-t="hero.titleMain"></span><span class="heroTag" data-t="hero.titleSub"></span></div></div>
+          <p class="heroSummary" data-t="hero.summary"></p>
+          <div class="facts" id="facts"></div>
+          <div class="cta liveOnly">
+            <button class="btn primary" type="button" data-copy="email" data-t="cta.copyEmail"></button>
+            <button class="btn" type="button" data-copy="phone" data-t="cta.copyPhone"></button>
+            <button class="btn" type="button" data-print data-t="cta.print"></button>
+          </div>
+        </div>
+        <aside class="stack" aria-label="Professional snapshot">
+          <div class="card">
+            <div class="label" data-t="hero.snapshotLabel"></div>
+            <div class="value" data-t="hero.snapshotValue"></div>
+            <p data-t="hero.snapshotBody"></p>
+          </div>
+          <div class="card">
+            <div class="label" data-t="hero.prefLabel"></div>
+            <div class="value" data-t="hero.prefValue"></div>
+            <p data-t="hero.prefBody"></p>
+          </div>
+          <div class="card">
+            <div class="label" data-t="hero.aiLabel"></div>
+            <div class="value" data-t="hero.aiValue"></div>
+            <p data-t="hero.aiBody"></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <section class="glass section" id="skills"><div class="intro"><h2 data-t="sections.skills.title"></h2><p data-t="sections.skills.intro"></p></div><div class="skills" id="skillsBox"></div></section>
+    <section class="glass section" id="projects"><div class="intro"><h2 data-t="sections.projects.title"></h2><p data-t="sections.projects.intro"></p></div><div class="projects" id="projectsBox"></div></section>
+    <section class="glass section" id="experience">
+      <div class="intro"><h2 data-t="sections.experience.title"></h2><p data-t="sections.experience.intro"></p></div>
+      <div class="timeline" id="expMain"></div>
+      <div class="acc"><button class="toggle liveOnly" id="toggle" type="button" aria-expanded="false" aria-controls="more"><span data-t="sections.experience.toggle"></span><span class="ico" id="toggleIcon" aria-hidden="true">+</span></button><div id="more" hidden></div></div>
+    </section>
+    <div class="two">
+      <section class="glass section" id="education"><div class="intro"><h2 data-t="sections.education.title"></h2></div><div class="stack" id="eduBox"></div></section>
+      <section class="glass section" id="training"><div class="intro"><h2 data-t="sections.training.title"></h2></div><div class="tile"><ul class="train" id="trainBox"></ul></div></section>
+    </div>
+    <section class="glass section" id="contact">
+      <div class="intro"><h2 data-t="sections.contact.title"></h2><p data-t="sections.contact.intro"></p></div>
+      <div class="contactGrid">
+        <div class="contactCard"><div class="stack" id="contactBox"></div><div class="pdf" data-t="sections.contact.pdf"></div></div>
+        <div class="contactCard"><div class="stack"><div class="contactItem"><div class="label" data-t="sections.contact.refsLabel"></div><div class="value" data-t="sections.contact.refsValue"></div></div><div class="cta liveOnly"><button class="btn primary" type="button" data-copy="email" data-t="cta.copyEmail"></button><button class="btn" type="button" data-copy="phone" data-t="cta.copyPhone"></button><button class="btn" type="button" data-print data-t="cta.print"></button></div></div></div>
+      </div>
+    </section>
+  </main>
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+  <script>
+    (() => {
+      const STORAGE = "akhan_cv_lang";
+      const CONTACT = { email: "akhanege@gmail.com", phone: "+90 530 417 50 10" };
+      const DATA = {
+        tr: {
+          metaTitle: "Akhan Ege Yazıcı | Interaktif Özgeçmiş",
+          metaDesc: "Akhan Ege Yazıcı için tek sayfa interaktif CV. Operasyon geçmişinden AI ve sistem geliştirmeye geçiş yapan giriş seviyesi aday.",
+          ogTitle: "Akhan Ege Yazıcı | Interaktif Özgeçmiş",
+          ogDesc: "Operasyon deneyimi, disiplinli öğrenme ve üç demo prototip ile giriş seviyesi AI ve sistem geliştirici.",
+          name: "Akhan Ege Yazıcı",
+          navRole: "AI ve Sistem Geliştirici",
+          printBanner: "Akhan Ege Yazıcı | Yazdırılabilir Özgeçmiş",
+          nav: { skills: "Yetenekler", projects: "AI Demoları", experience: "Deneyim", education: "Eğitim", contact: "İletişim" },
+          hero: {
+            titleMain: "AI Systems Architect & Integration Engineer",
+            titleSub: "LLM Infrastructure • MCP Development • Applied Automation",
+            summary: "Operasyon odaklı bir kariyerden AI ve sistem geliştirmeye geçiş yapıyorum. Zaman kritik süreçlerde kazandığım disiplin, yapılandırılmış düşünce ve koordinasyon becerilerini gerçek sistemlere, AI entegrasyonlarına ve devam eden teknik çalışmalara taşıyorum. Düzenli, ölçülü ve uygulama odaklı ilerlerim.",
+            snapshotLabel: "Profil", snapshotValue: "Operasyon geçmişi + AI, sistem ve mimari odaklı geçiş",
+            snapshotBody: "Yeni teknolojileri sürekli takip ediyor, yeni araçlara hızlı uyum sağlıyorum. ChatGPT, Codex 5.3, DeepSeek ve Claude Opus ile çalışıyor; MCP kurulumları ve özel MCP geliştirmeleri yapıyorum. Farklı programlara AI entegrasyonları kurarken sistem düşüncesi, mimari bakış ve gerçek proje yürütümüyle ilerliyorum.",
+            prefLabel: "Çalışma Tercihi", prefValue: "Remote / Full-Time teknik katkı",
+            prefBody: "Bağımsız çalışabilir, yapılandırılmış akışlarla ilerlerim. Şirket içi depolama sistemleri, süreç araçları, dijital dönüşüm işleri ve iç otomasyon çözümleri geliştirebiliyorum. 50+ kurumsal, küçük işletme ve operasyon odaklı web sistemi teslim ettim; iletişimim net ve sürdürülebilirdir.",
+            aiLabel: "AI Çalışması", aiValue: "Gerçek, aktif ve iteratif AI projeleri",
+            aiBody: "50+ web sistemi ve entegrasyon deneyimini şirket özelinde LLM mimarileri, AI iş akışı otomasyonu ve AI destekli doküman sistemlerine taşıyorum. Operasyonel ortamlara AI entegrasyonu ve dijital dönüşüm uygulamaları üzerinde aktif çalışıyor, mimariyi sürekli test edip iyileştiriyorum."
+          },
+          facts: ["Konum: Bodrum, Muğla - Türkiye", "Çalışma: Remote / Full-Time", "Askerlik: Tamamlandı", "İngilizce: İleri"],
+          cta: { copyEmail: "E-postayı Kopyala", copyPhone: "Telefonu Kopyala", print: "PDF / Yazdır" },
+          sections: {
+            skills: { title: "Yetenekler", intro: "Teknik temelim pratik prototipler ve sistematik öğrenme üzerine kurulu. Öğrenme aşamasında olan alanlar açıkça etiketlenmiştir." },
+            projects: { title: "AI Demo Projeleri", intro: "Aşağıdaki çalışmalar üretim sistemi değil, portföy için hazırlanmış demo / prototiplerdir.", badge: "Demo / Prototip" },
+            experience: { title: "İş Deneyimi", intro: "Ana odak son yıllardaki roller ve operasyonel disiplin. Daha eski roller gerektiğinde genişletilebilir.", toggle: "Tüm Deneyim" },
+            education: { title: "Eğitim" },
+            training: { title: "Eğitim ve Gelişim" },
+            contact: { title: "İletişim", intro: "Uzaktan tam zamanlı roller, junior AI / backend / sistem odaklı pozisyonlar ve disiplinli geçiş fırsatları için ulaşılabilir.", pdf: "Ayrıca bir PDF dosyası yoktur. 'PDF / Yazdır' düğmesi yazdırma akışıyla temiz bir PDF oluşturur.", refsLabel: "Referans", refsValue: "Referanslar talep üzerine paylaşılır." }
+          },
+          levels: { primary: "İleri", intermediate: "Orta Düzey", basic: "Orta Düzey", learning: "Öğreniliyor", beginner: "Başlangıç", prototype: "Prototip" },
+          toast: { email: "E-posta kopyalandı.", phone: "Telefon kopyalandı." },
+          skills: [
+            { title: "Programlama", items: [["Python", "primary"], ["C# (Advanced - Unity)", "primary"], ["SQL", "primary"], ["C++ (Orta Düzey)", "intermediate"]] },
+            { title: "Backend ve Sistemler", items: [["FastAPI (Orta Düzey)", "intermediate"], ["REST temelleri", "intermediate"], ["State / mantık modelleme", "intermediate"], ["Yapılandırılmış loglama", "intermediate"]] },
+            { title: "AI ve Otomasyon", items: [["LLM API entegrasyonu", "primary"], ["Prompt engineering", "primary"], ["Ajan mantığı prototipleri", "primary"], ["Görev ayrıştırma", "primary"]] },
+            { title: "DevOps", items: [["Git / GitHub", "primary"], ["Docker (Advanced - Learning)", "learning"], ["Lokal ortam kurulumu", "primary"]] },
+            { title: "Oyun Motorları", items: [["Unity (Beginner - prototyping)", "beginner"], ["Unreal Engine 4/5 (Beginner)", "beginner"]] },
+            { title: "Müşteri ve Operasyon Becerileri", items: [["İngilizce müşteri desteği", "primary"], ["KPI odaklı çağrı merkezi deneyimi", "primary"], ["Operasyon koordinasyonu", "primary"], ["Süreç disiplini", "primary"], ["Satış ve telemarketing", "primary"]] }
+          ],
+          projects: [
+            { title: "AI Destekli Analiz Demosu", text: "Dosya alma akışı, AI özetleme, yapılandırılmış çıktı ve FastAPI ile sergilenen prototip analiz akışı." },
+            { title: "Otonom Görev Ajanı (Prototip)", text: "Temel görev ayrıştırma, yinelemeli döngü ve hafif orkestrasyon mantığı içeren prototip." },
+            { title: "Simülasyon Mantığı Demosu", text: "Temel dünya / ajan mantığı, parametre bazlı deney fikri ve yapılandırılmış log kaydı yaklaşımı." }
+          ],
+          expMain: [
+            { c: "LST Lojistik", r: "Operasyon Uzmanı", p: "Şub 2019 - Eki 2024", x: "Havacılık lojistiği", b: ["Günlük iş akışlarını ve sevkiyat süreçlerini koordine ettim.", "Zaman kritik durumlarda hızlı ve ölçülü çözüm ürettim.", "Farklı ekipler arasında net iletişim ve süreç takibi sağladım."] },
+            { c: "Zone Fitness", r: "Satış Müdür Yardımcısı", p: "Oca 2018 - Şub 2019", x: "", b: ["Üyelik süreci, ekip koordinasyonu ve hedef takibine destek verdim."] },
+            { c: "Qualia Fitness & Wellness Club", r: "Satış Temsilcisi", p: "Eyl 2016 - Kas 2017", x: "", b: ["Müşteri kazanımı, ihtiyaç analizi ve satış görüşmeleri yürüttüm."] },
+            { c: "Pronet Security Services", r: "Güvenlik Danışmanı", p: "Tem 2016 - Oca 2017", x: "Part-time", b: ["Müşteri ihtiyaçlarına göre çözüm anlattım ve güven odaklı iletişim kurdum."] },
+            { c: "Teleperformance", r: "Müşteri Temsilcisi", p: "Haz 2014 - Şub 2015", x: "", b: ["İngilizce müşteri hizmeti sundum.", "KPI hedefleriyle uyumlu çağrı kalitesi ve süreklilik takibi yaptım."] }
+          ],
+          expMore: [
+            { c: "UPS", r: "Lojistik / Kurye", p: "Haz 2010 - Oca 2011", x: "", b: ["Saha teslimatları ve zaman duyarlı lojistik süreçlerinde görev aldım."] },
+            { c: "Promak Ltd", r: "Satış Sorumlusu", p: "Haz 2007 - Ağu 2008", x: "Part-time", b: ["Satış destek ve müşteri iletişim görevleri yürüttüm."] },
+            { c: "Sezonluk Turizm Rolleri", r: "Lobi Görevlisi / Garson / Barback", p: "2003 - 2005", x: "", b: ["Misafir deneyimi, servis düzeni ve ekip uyumu odaklı sezonluk roller."] }
+          ],
+          education: [
+            { s: "Bursa Uludağ University", d: "Tourism & Hospitality Management", m: "Associate, ongoing" },
+            { s: "Akçakoca Tourism & Hospitality Vocational High School", d: "Service / Hospitality", m: "Graduated 2006" }
+          ],
+          training: ["Customer Service Training", "English Customer Service Training", "Telemarketing Training (3 programs)", "Sales Psychology Training", "Body Language & Behavioral Training", "Effective Communication & Public Speaking", "Diction Training"],
+          contact: [["E-posta", "akhanege@gmail.com"], ["Telefon", "+90 530 417 50 10"], ["Konum", "Bodrum, Muğla, Türkiye"], ["Askerlik", "Tamamlandı"], ["Diller", "Türkçe (Anadil), İngilizce (İleri), Almanca (Temel - Öğreniliyor)"]]
+        },
+        en: {
+          metaTitle: "Akhan Ege Yazıcı | Interactive CV",
+          metaDesc: "Single-page interactive CV for Akhan Ege Yazıcı, an entry-level AI and systems developer transitioning from operations into AI and backend-oriented work.",
+          ogTitle: "Akhan Ege Yazıcı | Interactive CV",
+          ogDesc: "Entry-level AI and systems developer with an operations background, disciplined learning, and three demo prototypes.",
+          name: "Akhan Ege Yazıcı",
+          navRole: "AI & Systems Developer",
+          printBanner: "Akhan Ege Yazıcı | Printable CV",
+          nav: { skills: "Skills", projects: "AI Demos", experience: "Experience", education: "Education", contact: "Contact" },
+          hero: {
+            titleMain: "AI Systems Architect & Integration Engineer",
+            titleSub: "LLM Infrastructure • MCP Development • Applied Automation",
+            summary: "I am transitioning from an operations-focused career into AI and systems development. I bring process discipline, structured thinking, and calm execution from time-critical workflows into real systems, AI integrations, and ongoing technical work. I learn consistently, execute in a measured way, and stay implementation-focused.",
+            snapshotLabel: "Profile", snapshotValue: "Operations background with an AI, systems, and architecture focus",
+            snapshotBody: "I continuously track emerging technologies and adapt quickly to new tools. I work with ChatGPT, Codex 5.3, DeepSeek, and Claude Opus, including MCP installations and custom MCP development. I build AI integrations for different software environments with a system-thinking and architecture-first approach grounded in real project execution.",
+            prefLabel: "Work Preference", prefValue: "Remote / Full-Time technical contributor",
+            prefBody: "I can execute independently and work through structured delivery flows. I build internal company systems, storage workflows, process tools, and digital transformation layers, alongside internal automation. I have delivered 50+ web systems across corporate, small business, and operational contexts with reliable communication and clean handoff discipline.",
+            aiLabel: "AI Work", aiValue: "Applied AI development in active production paths",
+            aiBody: "My AI work is ongoing and implementation-driven. It includes company-specific LLM architecture, AI workflow automation, internal storage and AI-assisted document systems, and operational AI integrations. I iterate continuously, refine architecture in context, and improve systems through active project cycles."
+          },
+          facts: ["Location: Bodrum, Muğla - Türkiye", "Work: Remote / Full-Time", "Military: Completed", "English: Advanced"],
+          cta: { copyEmail: "Copy Email", copyPhone: "Copy Phone", print: "Export / Print PDF" },
+          sections: {
+            skills: { title: "Skills", intro: "The technical stack is grounded in practical prototypes and disciplined learning. Anything still in progress is labeled clearly." },
+            projects: { title: "AI Demo Projects", intro: "These are not production systems. They are portfolio-oriented demos and prototypes built to show direction and execution style.", badge: "Demo / Prototype" },
+            experience: { title: "Work Experience", intro: "The main view keeps focus on the most relevant and recent roles. Older roles can be expanded when needed.", toggle: "Full Experience" },
+            education: { title: "Education" },
+            training: { title: "Training & Development" },
+            contact: { title: "Contact", intro: "Available for remote full-time roles, junior AI / backend / systems tracks, and disciplined transition opportunities.", pdf: "There is no separate PDF file. The print flow is tuned to generate a clean PDF when you use the print button.", refsLabel: "References", refsValue: "References available upon request." }
+          },
+          levels: { primary: "Advanced", intermediate: "Intermediate", basic: "Intermediate", learning: "Learning", beginner: "Beginner", prototype: "Prototype" },
+          toast: { email: "Email copied.", phone: "Phone copied." },
+          skills: [
+            { title: "Programming", items: [["Python", "primary"], ["C# (Advanced - Unity)", "primary"], ["SQL", "primary"], ["C++ (Intermediate)", "intermediate"]] },
+            { title: "Backend & Systems", items: [["FastAPI (Intermediate)", "intermediate"], ["REST fundamentals", "intermediate"], ["State / logic modeling", "intermediate"], ["Structured logging", "intermediate"]] },
+            { title: "AI & Automation", items: [["LLM API integration", "primary"], ["Prompt engineering", "primary"], ["Agent logic prototypes", "primary"], ["Task decomposition", "primary"]] },
+            { title: "DevOps", items: [["Git / GitHub", "primary"], ["Docker (Advanced - Learning)", "learning"], ["Local environment setup", "primary"]] },
+            { title: "Game Engines", items: [["Unity (Beginner - prototyping)", "beginner"], ["Unreal Engine 4/5 (Beginner)", "beginner"]] },
+            { title: "Customer & Ops Skills", items: [["English customer support", "primary"], ["KPI-driven call center work", "primary"], ["Operations coordination", "primary"], ["Process discipline", "primary"], ["Sales and telemarketing", "primary"]] }
+          ],
+          projects: [
+            { title: "AI-Powered Analysis Demo", text: "A prototype flow covering file ingestion, AI summarization, structured output, and a FastAPI-based demo layer." },
+            { title: "Autonomous Task Agent (Prototype)", text: "A prototype centered on basic task decomposition, an iterative loop, and lightweight orchestration." },
+            { title: "Simulation Logic Demo", text: "A concept demo for simple world / agent logic, parameter-based experiments, and structured logging." }
+          ],
+          expMain: [
+            { c: "LST Lojistik", r: "Operations Specialist", p: "Feb 2019 - Oct 2024", x: "Aviation logistics", b: ["Coordinated day-to-day workflow and shipment operations.", "Handled time-critical issues with fast and measured decision-making.", "Maintained clear communication across teams and process checkpoints."] },
+            { c: "Zone Fitness", r: "Assistant Sales Manager", p: "Jan 2018 - Feb 2019", x: "", b: ["Supported membership operations, team coordination, and target follow-up."] },
+            { c: "Qualia Fitness & Wellness Club", r: "Sales Representative", p: "Sep 2016 - Nov 2017", x: "", b: ["Managed customer outreach, needs analysis, and sales conversations."] },
+            { c: "Pronet Security Services", r: "Security Consultant", p: "Jul 2016 - Jan 2017", x: "Part-time", b: ["Presented solutions based on customer needs and built trust through clear communication."] },
+            { c: "Teleperformance", r: "Customer Representative", p: "Jun 2014 - Feb 2015", x: "", b: ["Delivered English-language customer service.", "Worked against KPI targets for call quality, efficiency, and consistency."] }
+          ],
+          expMore: [
+            { c: "UPS", r: "Logistics / Courier", p: "Jun 2010 - Jan 2011", x: "", b: ["Worked in field delivery and time-sensitive logistics execution."] },
+            { c: "Promak Ltd", r: "Sales Responsible", p: "Jun 2007 - Aug 2008", x: "Part-time", b: ["Handled sales support and customer communication tasks."] },
+            { c: "Seasonal Hospitality Roles", r: "Lobby Staff / Waiter / Barback", p: "2003 - 2005", x: "", b: ["Seasonal service roles focused on guest experience, service discipline, and teamwork."] }
+          ],
+          education: [
+            { s: "Bursa Uludağ University", d: "Tourism & Hospitality Management", m: "Associate, ongoing" },
+            { s: "Akçakoca Tourism & Hospitality Vocational High School", d: "Service / Hospitality", m: "Graduated 2006" }
+          ],
+          training: ["Customer Service Training", "English Customer Service Training", "Telemarketing Training (3 programs)", "Sales Psychology Training", "Body Language & Behavioral Training", "Effective Communication & Public Speaking", "Diction Training"],
+          contact: [["Email", "akhanege@gmail.com"], ["Phone", "+90 530 417 50 10"], ["Location", "Bodrum, Muğla, Türkiye"], ["Military Service", "Completed"], ["Languages", "Turkish (Native), English (Advanced), German (Basic - Learning)"]]
+        },
+        de: {
+          metaTitle: "Akhan Ege Yazıcı | Interaktiver Lebenslauf",
+          metaDesc: "Einseitiger interaktiver Lebenslauf von Akhan Ege Yazıcı, einem Berufseinsteiger im Bereich AI und Systeme mit Hintergrund in Operations.",
+          ogTitle: "Akhan Ege Yazıcı | Interaktiver Lebenslauf",
+          ogDesc: "Berufseinsteiger für AI und Systeme mit Operations-Hintergrund, diszipliniertem Lernen und drei Demo-Prototypen.",
+          name: "Akhan Ege Yazıcı",
+          navRole: "AI- und Systementwickler",
+          printBanner: "Akhan Ege Yazıcı | Druckbare CV",
+          nav: { skills: "Kompetenzen", projects: "AI Demos", experience: "Erfahrung", education: "Bildung", contact: "Kontakt" },
+          hero: {
+            titleMain: "AI Systems Architect & Integration Engineer",
+            titleSub: "LLM Infrastructure • MCP Development • Applied Automation",
+            summary: "Ich wechsle von einer operationsorientierten Laufbahn in die AI- und Systementwicklung. Aus zeitkritischen Arbeitsablaeufen bringe ich Prozessdisziplin, strukturiertes Denken und ruhige Umsetzung in reale Systeme, AI-Integrationen und laufende technische Arbeit ein. Ich lerne konsequent, arbeite messbar und bleibe stark in der Umsetzung.",
+            snapshotLabel: "Profil", snapshotValue: "Operations-Hintergrund mit Fokus auf AI, Systeme und Architektur",
+            snapshotBody: "Ich verfolge neue Technologien kontinuierlich und passe mich schnell an neue Werkzeuge an. Ich arbeite mit ChatGPT, Codex 5.3, DeepSeek und Claude Opus, inklusive MCP-Installationen und eigener MCP-Entwicklung. Fuer verschiedene Software-Umgebungen baue ich AI-Integrationen mit Systemdenken, Architektur-Fokus und realer Projektausfuehrung.",
+            prefLabel: "Arbeitswunsch", prefValue: "Remote / Vollzeit als technischer Beitragender",
+            prefBody: "Ich kann Aufgaben eigenstaendig umsetzen und arbeite in strukturierten Ablaeufen. Ich entwickle interne Firmensysteme, Storage-Workflows, Prozesstools, Digitalisierungsloesungen und interne Automatisierungen. Mehr als 50 Websysteme fuer Unternehmen, kleine Betriebe und operative Einsaetze wurden von mir umgesetzt, mit verlaesslicher Kommunikation und klarer Uebergabe.",
+            aiLabel: "AI-Arbeit", aiValue: "Angewandte AI in laufenden Projekten",
+            aiBody: "Meine AI-Arbeit ist real, aktiv und iterativ. Dazu gehoeren unternehmensspezifische LLM-Architekturen, AI-Workflow-Automatisierung, interne Storage- und AI-gestuetzte Dokumentsysteme sowie AI-Integrationen in operative Umgebungen. Ich teste, verbessere und schaerfe die Architektur fortlaufend innerhalb echter Projektzyklen."
+          },
+          facts: ["Standort: Bodrum, Muğla - Türkiye", "Arbeit: Remote / Vollzeit", "Militärdienst: Abgeschlossen", "Englisch: Fortgeschritten"],
+          cta: { copyEmail: "E-Mail kopieren", copyPhone: "Telefon kopieren", print: "Export / Als PDF drucken" },
+          sections: {
+            skills: { title: "Kompetenzen", intro: "Der technische Stand basiert auf praktischen Prototypen und diszipliniertem Lernen. Alles im Lernstatus ist klar gekennzeichnet." },
+            projects: { title: "AI-Demo-Projekte", intro: "Dies sind keine Produktivsysteme, sondern Demo- und Prototyp-Projekte für das Portfolio.", badge: "Demo / Prototyp" },
+            experience: { title: "Berufserfahrung", intro: "Die Hauptansicht konzentriert sich auf die relevantesten und aktuelleren Rollen. Ältere Rollen können erweitert werden.", toggle: "Gesamte Erfahrung" },
+            education: { title: "Bildung" },
+            training: { title: "Training & Entwicklung" },
+            contact: { title: "Kontakt", intro: "Verfügbar für Remote-Vollzeitrollen, Junior-Positionen in AI / Backend / Systemen und strukturierte Übergangsmöglichkeiten.", pdf: "Es gibt keine separate PDF-Datei. Die Druckansicht ist so abgestimmt, dass daraus eine saubere PDF entsteht.", refsLabel: "Referenzen", refsValue: "Referenzen auf Anfrage verfügbar." }
+          },
+          levels: { primary: "Fortgeschritten", intermediate: "Mittleres Niveau", basic: "Mittleres Niveau", learning: "Lernend", beginner: "Anfänger", prototype: "Prototyp" },
+          toast: { email: "E-Mail kopiert.", phone: "Telefon kopiert." },
+          skills: [
+            { title: "Programmierung", items: [["Python", "primary"], ["C# (Fortgeschritten - Unity)", "primary"], ["SQL", "primary"], ["C++ (Mittleres Niveau)", "intermediate"]] },
+            { title: "Backend & Systeme", items: [["FastAPI (Mittleres Niveau)", "intermediate"], ["REST-Grundlagen", "intermediate"], ["State- / Logikmodellierung", "intermediate"], ["Strukturierte Protokollierung", "intermediate"]] },
+            { title: "AI & Automatisierung", items: [["LLM-API-Integration", "primary"], ["Prompt Engineering", "primary"], ["Agentenlogik-Prototypen", "primary"], ["Aufgabenzerlegung", "primary"]] },
+            { title: "DevOps", items: [["Git / GitHub", "primary"], ["Docker (Fortgeschritten - Lernend)", "learning"], ["Lokale Umgebungs-Einrichtung", "primary"]] },
+            { title: "Game Engines", items: [["Unity (Beginner - prototyping)", "beginner"], ["Unreal Engine 4/5 (Beginner)", "beginner"]] },
+            { title: "Kunden- und Ops-Kompetenzen", items: [["Englischer Kundensupport", "primary"], ["KPI-gesteuerte Callcenter-Arbeit", "primary"], ["Operations-Koordination", "primary"], ["Prozessdisziplin", "primary"], ["Vertrieb und Telemarketing", "primary"]] }
+          ],
+          projects: [
+            { title: "AI-gestützte Analyse-Demo", text: "Ein Prototyp mit Dateieingabe, AI-Zusammenfassung, strukturierter Ausgabe und einer FastAPI-Demoebene." },
+            { title: "Autonomer Aufgaben-Agent (Prototyp)", text: "Ein Prototyp mit einfacher Aufgabenzerlegung, iterativer Schleife und leichter Orchestrierung." },
+            { title: "Simulationslogik-Demo", text: "Ein Konzept für einfache Welt- / Agentenlogik, parameterbasierte Experimente und strukturierte Logs." }
+          ],
+          expMain: [
+            { c: "LST Lojistik", r: "Operations Specialist", p: "Feb 2019 - Okt 2024", x: "Luftfahrtlogistik", b: ["Koordinierte tägliche Arbeitsabläufe und Sendungsprozesse.", "Löste zeitkritische Probleme schnell und mit Augenmaß.", "Sicherte klare Kommunikation zwischen Teams und Prozessschritten."] },
+            { c: "Zone Fitness", r: "Assistant Sales Manager", p: "Jan 2018 - Feb 2019", x: "", b: ["Unterstützte Mitgliedschaftsprozesse, Teamkoordination und Zielverfolgung."] },
+            { c: "Qualia Fitness & Wellness Club", r: "Sales Representative", p: "Sep 2016 - Nov 2017", x: "", b: ["Führte Kundenansprache, Bedarfsanalyse und Verkaufsgespräche."] },
+            { c: "Pronet Security Services", r: "Security Consultant", p: "Jul 2016 - Jan 2017", x: "Teilzeit", b: ["Erklärte Lösungen passend zum Kundenbedarf und kommunizierte vertrauensbildend."] },
+            { c: "Teleperformance", r: "Customer Representative", p: "Jun 2014 - Feb 2015", x: "", b: ["Leistete englischsprachigen Kundenservice.", "Arbeitete mit KPI-Zielen für Qualität, Effizienz und Konstanz."] }
+          ],
+          expMore: [
+            { c: "UPS", r: "Logistik / Kurier", p: "Jun 2010 - Jan 2011", x: "", b: ["Arbeitete in Auslieferung und zeitkritischer Logistik."] },
+            { c: "Promak Ltd", r: "Sales Responsible", p: "Jun 2007 - Aug 2008", x: "Teilzeit", b: ["Übernahm Vertriebsunterstützung und Kundenkommunikation."] },
+            { c: "Saisonale Hospitality-Rollen", r: "Lobby Staff / Waiter / Barback", p: "2003 - 2005", x: "", b: ["Saisonale Servicerollen mit Fokus auf Gasterlebnis, Service-Disziplin und Teamarbeit."] }
+          ],
+          education: [
+            { s: "Bursa Uludağ University", d: "Tourism & Hospitality Management", m: "Associate, ongoing" },
+            { s: "Akçakoca Tourism & Hospitality Vocational High School", d: "Service / Hospitality", m: "Graduated 2006" }
+          ],
+          training: ["Customer Service Training", "English Customer Service Training", "Telemarketing Training (3 programs)", "Sales Psychology Training", "Body Language & Behavioral Training", "Effective Communication & Public Speaking", "Diction Training"],
+          contact: [["E-Mail", "akhanege@gmail.com"], ["Telefon", "+90 530 417 50 10"], ["Standort", "Bodrum, Muğla, Türkiye"], ["Militärdienst", "Abgeschlossen"], ["Sprachen", "Türkisch (Muttersprache), Englisch (Fortgeschritten), Deutsch (Grundlegend - Lernend)"]]
+        }
+      };
+
+      const $ = (s, p = document) => p.querySelector(s);
+      const $$ = (s, p = document) => [...p.querySelectorAll(s)];
+      const get = (obj, key) => key.split(".").reduce((a, b) => (a ? a[b] : ""), obj) || "";
+
+      function makeSkillGroup(group, dict) {
+        const el = document.createElement("article");
+        el.className = "tile";
+        el.innerHTML = "<h3></h3><ul class='list'></ul>";
+        $("h3", el).textContent = group.title;
+        const ul = $(".list", el);
+        group.items.forEach(([name, level]) => {
+          const li = document.createElement("li");
+          li.className = "skill";
+          li.innerHTML = "<span></span><span class='tag'></span>";
+          $("span", li).textContent = name;
+          $(".tag", li).textContent = dict.levels[level];
+          ul.appendChild(li);
+        });
+        return el;
+      }
+
+      function makeProject(project, dict) {
+        const el = document.createElement("article");
+        el.className = "project";
+        el.innerHTML = "<div class='topline'><h3></h3><span class='badge'></span></div><p></p>";
+        $("h3", el).textContent = project.title;
+        $(".badge", el).textContent = dict.sections.projects.badge;
+        $("p", el).textContent = project.text;
+        return el;
+      }
+
+      function makeExp(item) {
+        const el = document.createElement("article");
+        el.className = "item";
+        el.innerHTML = "<h3></h3><div class='meta'></div><ul class='bul'></ul>";
+        $("h3", el).textContent = item.c + " - " + item.r;
+        const meta = $(".meta", el);
+        [item.p, item.x].filter(Boolean).forEach(v => {
+          const span = document.createElement("span");
+          span.textContent = v;
+          meta.appendChild(span);
+        });
+        const ul = $(".bul", el);
+        item.b.forEach(t => {
+          const li = document.createElement("li");
+          li.textContent = t;
+          ul.appendChild(li);
+        });
+        return el;
+      }
+
+      function makeEdu(item) {
+        const el = document.createElement("article");
+        el.className = "tile";
+        el.innerHTML = "<h3></h3><p></p><p class='value' style='font-size:.95rem'></p>";
+        $("h3", el).textContent = item.s;
+        $("p", el).textContent = item.d;
+        $$(".value", el)[0].textContent = item.m;
+        return el;
+      }
+
+      function makeContact(item) {
+        const el = document.createElement("div");
+        el.className = "contactItem";
+        el.innerHTML = "<div class='label'></div><div class='value'></div>";
+        $(".label", el).textContent = item[0];
+        $(".value", el).textContent = item[1];
+        return el;
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(text);
+        return new Promise((resolve, reject) => {
+          try {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            ta.remove();
+            resolve();
+          } catch (e) { reject(e); }
+        });
+      }
+
+      let toastTimer = 0;
+      function showToast(msg) {
+        const el = $("#toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+      }
+
+      function render(lang) {
+        const dict = DATA[lang] || DATA.tr;
+        document.documentElement.lang = lang;
+        document.title = dict.metaTitle;
+        $('meta[name="description"]').setAttribute("content", dict.metaDesc);
+        $('meta[property="og:title"]').setAttribute("content", dict.ogTitle);
+        $('meta[property="og:description"]').setAttribute("content", dict.ogDesc);
+
+        $$("[data-t]").forEach(el => el.textContent = get(dict, el.dataset.t));
+        $$(".lang").forEach(el => {
+          const active = el.dataset.lang === lang;
+          el.classList.toggle("active", active);
+          el.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+
+        const facts = $("#facts"); facts.innerHTML = "";
+        dict.facts.forEach(text => {
+          const span = document.createElement("span");
+          span.className = "fact";
+          span.textContent = text;
+          facts.appendChild(span);
+        });
+
+        const skills = $("#skillsBox"); skills.innerHTML = "";
+        dict.skills.forEach(group => skills.appendChild(makeSkillGroup(group, dict)));
+
+        const projects = $("#projectsBox"); projects.innerHTML = "";
+        dict.projects.forEach(project => projects.appendChild(makeProject(project, dict)));
+
+        const expMain = $("#expMain"); expMain.innerHTML = "";
+        dict.expMain.forEach(item => expMain.appendChild(makeExp(item)));
+
+        const more = $("#more"); more.innerHTML = "";
+        dict.expMore.forEach(item => more.appendChild(makeExp(item)));
+
+        const edu = $("#eduBox"); edu.innerHTML = "";
+        dict.education.forEach(item => edu.appendChild(makeEdu(item)));
+
+        const train = $("#trainBox"); train.innerHTML = "";
+        dict.training.forEach(text => {
+          const li = document.createElement("li");
+          li.textContent = text;
+          train.appendChild(li);
+        });
+
+        const contact = $("#contactBox"); contact.innerHTML = "";
+        dict.contact.forEach(item => contact.appendChild(makeContact(item)));
+
+        localStorage.setItem(STORAGE, lang);
+      }
+
+      $$("[data-go]").forEach(btn => btn.addEventListener("click", () => {
+        const target = document.getElementById(btn.dataset.go);
+        if (target) target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      }));
+
+      $$(".lang").forEach(btn => btn.addEventListener("click", () => render(btn.dataset.lang)));
+
+      $$("[data-copy]").forEach(btn => btn.addEventListener("click", () => {
+        const dict = DATA[localStorage.getItem(STORAGE)] || DATA.tr;
+        const isEmail = btn.dataset.copy === "email";
+        copyText(isEmail ? CONTACT.email : CONTACT.phone).then(() => showToast(isEmail ? dict.toast.email : dict.toast.phone));
+      }));
+
+      $$("[data-print]").forEach(btn => btn.addEventListener("click", () => window.print()));
+      (function initBackground() {
+        const canvas = $("#bgfx");
+        const ctx = canvas.getContext("2d");
+        const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const mobile = /Mobi|Android|iPhone/i.test(navigator.userAgent) || window.innerWidth < 768;
+        const cfg = {
+          count: mobile ? 40 : 90,
+          spreadX: mobile ? 0.9 : 1,
+          spreadY: mobile ? 0.7 : 0.8,
+          link: mobile ? 120 : 150,
+          maxLinks: 3,
+          pulseEvery: 2200,
+          pulseSpeed: 0.013,
+          parallax: mobile ? 10 : 18
+        };
+        let w = 0, h = 0, dpr = 1, raf = 0, last = 0, lastPulse = 0;
+        let mouseX = 0, mouseY = 0, targetX = 0, targetY = 0;
+        let nodes = [], edges = [], pulses = [];
+
+        function rand(min, max) { return Math.random() * (max - min) + min; }
+        function dist(a, b) { const dx = a.baseX - b.baseX, dy = a.baseY - b.baseY, dz = a.z - b.z; return Math.sqrt(dx * dx + dy * dy + dz * dz); }
+
+        function resize() {
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          w = window.innerWidth;
+          h = window.innerHeight;
+          canvas.width = Math.round(w * dpr);
+          canvas.height = Math.round(h * dpr);
+          canvas.style.width = w + "px";
+          canvas.style.height = h + "px";
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          build();
+          draw(0);
+        }
+
+        function build() {
+          nodes = [];
+          edges = [];
+          pulses = [];
+          for (let i = 0; i < cfg.count; i++) {
+            nodes.push({
+              baseX: rand(w * (0.5 - cfg.spreadX * 0.5), w * (0.5 + cfg.spreadX * 0.5)),
+              baseY: rand(h * (0.5 - cfg.spreadY * 0.5), h * (0.5 + cfg.spreadY * 0.5)),
+              z: rand(-8, 8),
+              phase: rand(0, Math.PI * 2),
+              speed: rand(0.4, 0.9),
+              amp: rand(6, 22),
+              size: rand(1.1, 2.2),
+              alpha: rand(0.35, 0.75),
+              links: 0,
+              x: 0,
+              y: 0
+            });
+          }
+          for (let i = 0; i < nodes.length; i++) {
+            for (let j = i + 1; j < nodes.length; j++) {
+              if (nodes[i].links >= cfg.maxLinks || nodes[j].links >= cfg.maxLinks) continue;
+              const d = dist(nodes[i], nodes[j]);
+              if (d < cfg.link) {
+                nodes[i].links++;
+                nodes[j].links++;
+                edges.push({ i, j, d });
+              }
+            }
+          }
+        }
+
+        function spawnPulse(now) {
+          if (!edges.length || now - lastPulse < cfg.pulseEvery) return;
+          const edge = edges[Math.floor(Math.random() * edges.length)];
+          pulses.push({ edge, t: 0 });
+          lastPulse = now;
+        }
+
+        function project(node, time) {
+          const depth = (node.z + 12) / 24;
+          const px = mouseX * cfg.parallax * depth;
+          const py = mouseY * cfg.parallax * depth * 0.6;
+          node.x = node.baseX + Math.sin(time * node.speed + node.phase) * node.amp + px;
+          node.y = node.baseY + Math.cos(time * node.speed * 0.7 + node.phase) * node.amp + py;
+        }
+
+        function draw(timeMs) {
+          const time = timeMs * 0.001;
+          ctx.clearRect(0, 0, w, h);
+          mouseX += (targetX - mouseX) * 0.04;
+          mouseY += (targetY - mouseY) * 0.04;
+
+          nodes.forEach(node => project(node, reduced ? 0 : time));
+
+          ctx.lineWidth = 1;
+          edges.forEach(edge => {
+            const a = nodes[edge.i], b = nodes[edge.j];
+            const dx = a.x - b.x, dy = a.y - b.y;
+            const current = Math.sqrt(dx * dx + dy * dy);
+            const alpha = Math.max(0.03, (1 - current / (cfg.link * 1.05)) * 0.16);
+            if (alpha <= 0) return;
+            ctx.strokeStyle = "rgba(139,92,246," + alpha.toFixed(3) + ")";
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.lineTo(b.x, b.y);
+            ctx.stroke();
+          });
+
+          if (!reduced) spawnPulse(timeMs);
+          for (let i = pulses.length - 1; i >= 0; i--) {
+            const p = pulses[i];
+            p.t += reduced ? 1 : cfg.pulseSpeed * Math.max(16, timeMs - last);
+            if (p.t >= 1) {
+              pulses.splice(i, 1);
+              continue;
+            }
+            const a = nodes[p.edge.i], b = nodes[p.edge.j];
+            const x = a.x + (b.x - a.x) * p.t;
+            const y = a.y + (b.y - a.y) * p.t;
+            ctx.fillStyle = "rgba(52,211,153," + (0.8 * (1 - p.t * p.t)).toFixed(3) + ")";
+            ctx.beginPath();
+            ctx.arc(x, y, mobile ? 1.8 : 2.2, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          nodes.forEach(node => {
+            ctx.fillStyle = "rgba(167,139,250," + node.alpha + ")";
+            ctx.beginPath();
+            ctx.arc(node.x, node.y, node.size, 0, Math.PI * 2);
+            ctx.fill();
+          });
+
+          last = timeMs;
+          if (!reduced) raf = requestAnimationFrame(draw);
+        }
+
+        window.addEventListener("resize", resize, { passive: true });
+        window.addEventListener("pointermove", e => {
+          targetX = (e.clientX / window.innerWidth) * 2 - 1;
+          targetY = (e.clientY / window.innerHeight) * -2 + 1;
+        }, { passive: true });
+
+        resize();
+        if (!reduced) raf = requestAnimationFrame(draw);
+      })();
+
+      const toggle = $("#toggle"), more = $("#more"), icon = $("#toggleIcon");
+      toggle.addEventListener("click", () => {
+        const open = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", open ? "false" : "true");
+        more.hidden = open;
+        icon.textContent = open ? "+" : "-";
+      });
+
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          const nav = document.querySelector(".navlink[data-go='" + entry.target.id + "']");
+          if (nav && entry.isIntersecting) {
+            $$(".navlink").forEach(el => el.classList.remove("active"));
+            nav.classList.add("active");
+          }
+        });
+      }, { rootMargin: "-35% 0px -55% 0px", threshold: .1 });
+
+      ["skills", "projects", "experience", "education", "contact"].forEach(id => observer.observe(document.getElementById(id)));
+      render(localStorage.getItem(STORAGE) || "tr");
+    })();
+  </script>
+</body>
+</html>
